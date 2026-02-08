@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PLI Santosh Voice Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>PLI Santosh Voice Calculator</h1>
+
+<label>Sum Assured (₹)</label>
+<input id="sumAssured" placeholder="Speak or type amount">
+
+<label>Age</label>
+<input id="age" placeholder="Speak or type age">
+
+<label>Term (years)</label>
+<input id="term" placeholder="Speak or type term">
+
+<div class="buttons">
+<button onclick="startVoice('sumAssured')">🎤 Speak Sum Assured</button>
+<button onclick="startVoice('age')">🎤 Speak Age</button>
+<button onclick="startVoice('term')">🎤 Speak Term</button>
+</div>
+
+<button class="calculate" onclick="calculate()">Calculate Premium (Demo)</button>
+
+<h2 id="result"></h2>
+
+<p class="disclaimer">
+Disclaimer: This calculator is for assistance only. Verify with official Postal Life Insurance tables.
+</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
